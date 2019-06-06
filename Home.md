@@ -12,7 +12,8 @@ https://www.reddit.com/r/Unity3D/comments/bx61s0/making_magic_fire_effect_in_uni
 ## unity plugins to use
 https://github.com/ArchonInteractive/SwissArmyLib
 
-
+## ml
+- start https://github.com/Unity-Technologies/ml-agents
 - ml navigated quadcopter
 https://www.reddit.com/r/Unity3D/comments/bx3e6k/testing_my_trained_quadcopter_model_on_flooded/
 active physics riging
