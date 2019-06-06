@@ -31,4 +31,64 @@ SFM - blender HARD WAY
 https://steamcommunity.com/sharedfiles/filedetails/?id=245723825
 
 Depth from monocular!
-https://ai.googleblog.com/2019/05/moving-camera-moving-people-deep.html?m=1
+https://ai.goog
+
+
+- mixamo free ragdoll animations = lots
+https://www.mixamo.com/#/?page=1&type=Motion%2CMotionPack
+[how to import](https://www.youtube.com/watch?v=kHqCqtFNRMQ)
+
+- +1. Sonniss 30GB Sound Library
+
+- free aura volumetric plugin
+https://assetstore.unity.com/packages/tools/particles-effects/aura-volumetric-lighting-111664
+
+leblog.com/2019/05/moving-camera-moving-people-deep.html?m=1
+
+procedural toolkit
+https://assetstore.unity.com/packages/tools/utilities/procedural-toolkit-16508
+
+dotween = DOTween is a fast, efficient, fully type-safe object-oriented animation engine, optimized for C#.
+It is also the evolution of HOTween, my previous Unity tween engine.
+https://assetstore.unity.com/packages/tools/animation/dotween-hotween-v2-27676
+
+surge - set of usefull stuff
+```
+Tween
+Animate anything with style and just one line of code.
+State Machine
+Logical, visual, sane, organization for turning small things into powerful solutions.
+Singleton
+Simplified global access, streamlined solution development and portable, reusable tool creation at your fingertips.
+Display Object
+Ultimate control for visual content availability.
+Spline
+Powerful and elegant tools for visualing a spline, moving objects along a complex path, controlling particles systems and more!
+Chooser
+The complete solution for identifying and responding to pointing or gazing.
+Collider Button
+A unified button solution that operates as expected across any and all platforms from mobile to virtual reality.
+Communication
+Local area networking made easy.
+For documentation and more information visit the official site.
+```
+https://assetstore.unity.com/packages/tools/utilities/surge-107312
+
+
+FixedUpdateInterpolation.cs
+- like ragdol interpolates anything on fixed update
+
+invoker
+https://gist.github.com/FlaShG/09b80bbc02a4bb6f9e2dda23ff9c5f8d
+### lists
+- 5 assets (cinemachina, postprocess stack, screenshoter, unity recorder, mixamo
+https://runemarkstudio.com/blog/51-free-asset-for-unity-that-you-will-use-all-the-time/
+- reddit lot of
+https://www.reddit.com/r/Unity3D/comments/adsptv/51_free_assets_for_unity_that_im_using_all_the/
+
+
+
+
+### paid
+[Animancer Pro](https://assetstore.unity.com/packages/tools/animation/animancer-pro-116514)
+
