@@ -5,7 +5,9 @@ also different times
 
 # todo
 - ability system
-https://github.com/sjai013/UnityGameplayAbilitySystem
+https://github.com/sjai013/UnityGameplayAbilitySystem 
+   - fire
+https://www.reddit.com/r/Unity3D/comments/bx61s0/making_magic_fire_effect_in_unity/
 
 ## unity plugins to use
 https://github.com/ArchonInteractive/SwissArmyLib
