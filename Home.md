@@ -52,6 +52,9 @@ dotween = DOTween is a fast, efficient, fully type-safe object-oriented animatio
 It is also the evolution of HOTween, my previous Unity tween engine.
 https://assetstore.unity.com/packages/tools/animation/dotween-hotween-v2-27676
 
+a better actor =  Easily Directable AI Actor for Unreal & Unity Sequences 
+https://github.com/alexismorin/A-Better-Actor
+
 surge - set of usefull stuff
 ```
 Tween
