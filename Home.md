@@ -44,9 +44,9 @@ Depth from monocular!
 https://ai.goog
 
 
-- mixamo free ragdoll animations = lots
-https://www.mixamo.com/#/?page=1&type=Motion%2CMotionPack
-[how to import](https://www.youtube.com/watch?v=kHqCqtFNRMQ)
+- [x] mixamo free ragdoll animations = lots
+  - [url](https://www.mixamo.com/#/?page=1&type=Motion%2CMotionPack)
+  - [x] [how to import](https://www.youtube.com/watch?v=kHqCqtFNRMQ)
 
 - +1. Sonniss 30GB Sound Library
 
